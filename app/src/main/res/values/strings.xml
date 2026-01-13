@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Todo</string>
+    <string name="title_todo">Todo</string>
+    <string name="filter_current">Текущие</string>
+    <string name="filter_completed">Выполненные</string>
+    <string name="empty_tasks_current">Нет запланированных задач</string>
+    <string name="empty_tasks_completed">Нет выполненных задач</string>
+    <string name="add_task_button">Добавить задачу</string>
+    <string name="edit_task_title_new">Новая задача</string>
+    <string name="edit_task_title_edit">Редактировать задачу</string>
+    <string name="task_title_hint">Название</string>
+    <string name="task_description_hint">Описание</string>
+    <string name="save_button">Сохранить</string>
+    <string name="add_button">Добавить</string>
+    <string name="delete_button">Удалить</string>
+    <string name="back_button">Назад</string>
+</resources>
